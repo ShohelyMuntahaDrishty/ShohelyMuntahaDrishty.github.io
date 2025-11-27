@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shohely Muntaha Drishty — Portfolio</title>
+  <meta name="description" content="Portfolio of Shohely Muntaha Drishty — CSE, RUET" />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:#7c3aed;
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+      --fw-medium:600;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:linear-gradient(180deg,#071026 0%, #07172b 60%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:32px;
+    }
+
+    .container{max-width:1100px;margin:0 auto}
+
+    header{
+      display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;
+    }
+    .brand{display:flex;gap:14px;align-items:center}
+    .avatar{
+      width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#4f46e5);
+      display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;color:white;box-shadow:0 6px 18px rgba(124,58,237,0.18);
+    }
+    h1{margin:0;font-size:20px}
+    .meta{color:var(--muted);font-size:13px}
+
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:500}
+    nav a.primary{background:linear-gradient(90deg,var(--accent),#4f46e5);padding:8px 12px;border-radius:10px;color:white}
+
+    main{display:grid;grid-template-columns:1fr 360px;gap:28px}
+
+    /* Hero card */
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);padding:28px;box-shadow:0 8px 30px rgba(2,6,23,0.6);backdrop-filter:blur(6px);
+    }
+
+    .hero{
+      display:flex;gap:20px;align-items:center
+    }
+    .hero-info{flex:1}
+    .name{font-size:28px;margin:0 0 6px 0}
+    .sub{color:var(--muted);margin:0 0 16px 0}
+    .buttons{display:flex;gap:12px}
+    .btn{border:0;padding:10px 14px;border-radius:10px;font-weight:600;cursor:pointer}
+    .btn.outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .btn.primary{background:linear-gradient(90deg,var(--accent),#4f46e5);color:white}
+
+    /* About & stats */
+    .about{margin-top:18px;color:var(--muted)}
+    .stats{display:flex;gap:12px;margin-top:16px}
+    .stat{background:var(--glass);padding:10px;border-radius:10px;text-align:center;min-width:76px}
+    .stat strong{display:block;font-size:16px}
+    .stat small{color:var(--muted)}
+
+    /* Right column */
+    .side{position:sticky;top:32px}
+    .profile-card{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
+    .profile-card h3{margin:0}
+    .tag{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+    /* Sections */
+    section{margin-top:18px}
+    .projects{display:grid;gap:12px}
+    .project{display:flex;align-items:center;gap:12px;padding:12px;border-radius:10px;background:rgba(255,255,255,0.02)}
+    .project .dot{width:56px;height:56px;border-radius:8px;background:linear-gradient(135deg,#0ea5a6,#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700}
+
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{padding:8px 10px;border-radius:12px;background:rgba(255,255,255,0.03);font-size:13px}
+
+    footer{margin-top:30px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* Responsive */
+    @media (max-width:880px){
+      body{padding:18px}
+      main{grid-template-columns:1fr}
+      .side{position:static}
+      .avatar{width:56px;height:56px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">SM</div>
+        <div>
+          <h1>Shohely Muntaha Drishty</h1>
+          <div class="meta">CSE — RUET</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="primary">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div>
+        <div class="card hero">
+          <div class="hero-info">
+            <p class="sub">Hello! I'm <strong>Shohely (Muntaha Drishty)</strong>, a Computer Science student at RUET focused on learning web development, embedded systems, and algorithms. I enjoy building small projects and learning new technologies.</p>
+            <div class="buttons">
+              <button class="btn primary" onclick="location.href='#projects'">See Projects</button>
+              <button class="btn outline" onclick="location.href='#contact'">Get in touch</button>
+            </div>
+
+            <div class="about">
+              <p>I am currently studying in the Department of Computer Science and Engineering (CSE) at RUET. I am passionate about coding, problem solving, and creating useful applications that solve everyday problems.</p>
+              <div class="stats">
+                <div class="stat"><strong>RUET</strong><small>University</small></div>
+                <div class="stat"><strong>CSE</strong><small>Department</small></div>
+                <div class="stat"><strong>Student</strong><small>Role</small></div>
+              </div>
+            </div>
+          </div>
+          <div style="min-width:160px;text-align:center">
+            <img alt="profile placeholder" src="https://via.placeholder.com/140x140.png?text=SM" style="border-radius:12px;display:block;margin:0 auto;box-shadow:0 10px 30px rgba(2,6,23,0.6)" />
+            <div style="margin-top:10px;color:var(--muted)">Based in Bangladesh</div>
+          </div>
+        </div>
+
+        <section id="projects">
+          <h2 style="margin:0 0 10px 0">Projects & Work</h2>
+          <div class="projects">
+            <div class="project card">
+              <div class="dot">W</div>
+              <div>
+                <strong>Web Portfolio</strong>
+                <div class="meta">Personal portfolio built with HTML/CSS — deployed on GitHub Pages</div>
+              </div>
+            </div>
+
+            <div class="project card">
+              <div class="dot">A</div>
+              <div>
+                <strong>Algo Practice</strong>
+                <div class="meta">Solved algorithm problems and implemented sorting/searching in C++</div>
+              </div>
+            </div>
+
+            <div class="project card">
+              <div class="dot">E</div>
+              <div>
+                <strong>Embedded Mini-Project</strong>
+                <div class="meta">Worked with STM32/Arduino for basic I/O and sensors</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="skills">
+          <h2 style="margin:16px 0 10px 0">Skills</h2>
+          <div class="skills card" style="padding:12px">
+            <span class="skill">HTML &amp; CSS</span>
+            <span class="skill">JavaScript (basic)</span>
+            <span class="skill">C / C++</span>
+            <span class="skill">STM32 / Arduino</span>
+            <span class="skill">Git &amp; GitHub</span>
+            <span class="skill">Data Structures</span>
+          </div>
+        </section>
+
+        <section id="contact">
+          <h2 style="margin:16px 0 10px 0">Contact</h2>
+          <div class="card" style="display:flex;flex-direction:column;gap:10px">
+            <p style="margin:0;color:var(--muted)">Feel free to reach out for collaborations, questions, or project requests.</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <a class="btn primary" href="mailto:example@example.com">Email Me</a>
+              <a class="btn outline" href="#">LinkedIn</a>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <aside class="side">
+        <div class="card profile-card">
+          <img src="https://via.placeholder.com/96x96.png?text=SM" alt="avatar" style="border-radius:12px" />
+          <h3>Shohely Muntaha Drishty</h3>
+          <div class="tag">CSE, RUET</div>
+          <p style="margin:8px 0 0 0;color:var(--muted);font-size:14px">Student | Learner | Builder</p>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h4 style="margin:0 0 8px 0">Education</h4>
+          <div style="color:var(--muted);font-size:14px">B.Sc. in Computer Science and Engineering — RUET</div>
+          <hr style="border:none;height:1px;background:rgba(255,255,255,0.03);margin:12px 0">
+          <h4 style="margin:0 0 8px 0">Available For</h4>
+          <div style="color:var(--muted);font-size:14px">Internships · Projects · Mentorship</div>
+        </div>
+
+      </aside>
+    </main>
+
+    <footer>
+      Built with ❤️ — Shohely Muntaha Drishty • RUET
+    </footer>
+  </div>
+</body>
+</html>
